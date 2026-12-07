@@ -1,13 +1,19 @@
 {
   "name": "dsa-typescript",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Pattern-based Data Structures and Algorithms in TypeScript",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "run": "tsx",
+    "dev": "tsx watch",
+    "typecheck": "tsc --noEmit"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "typescript",
+    "dsa",
+    "algorithms",
+    "data-structures"
+  ],
+  "author": "Praduman Kumar",
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
